@@ -1,6 +1,6 @@
 # Features implemented:
 * Particle generator
-*    * Create small explosion of rock-particles when a bullet collides with a rock
+    * Create small explosion of rock-particles when a bullet collides with a rock
 * Bullets will bounce off the edge of the screen
 * Camera movement is bound to the active player-controlled entity
 * 3 levels of matrix hierarchy (tank->turret->bullet spawning nodes)
